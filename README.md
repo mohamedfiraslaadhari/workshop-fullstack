@@ -74,8 +74,6 @@ Les questions (`frontend/src/data/quizQuestions.js`) ont été rédigées avec l
 - Les tests E2E remettent les produits de départ avant chaque test, car le backend garde ses données en mémoire.
 - La question 4 du quiz précise « avec React 16 et avant » : depuis React 17, `event.persist()` ne sert plus à rien.
 
-## Utilisation d'un assistant IA
 
-Ce projet a été réalisé avec l'aide de l'assistant IA Claude (Anthropic) : explications étape par étape, génération de code à partir de l'énoncé, rédaction des questions du quiz, correction d'erreurs. Le code a été lancé et vérifié par l'étudiant avec les tests ci-dessus.
 
 Auteur : Mohamed Firas Laâdhari, Université Sesame.
